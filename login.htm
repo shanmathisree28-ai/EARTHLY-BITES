@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="login.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="im1">
+  <nav class="navbar navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="c:\Users\shanm\Downloads\Earthly.png" alt="" width="56" height="50" class="d-inline-block align-text-center">
+      EARTHLY BITES
+    </a>
+    <a href="c:\HTML\Sign up.htm"><button>Sign up</button></a>
+        <ul class="nav justify-content-end">
+  <li class="nav-item tit">
+    <a class="nav-link active" aria-current="page" href="Earthly bites.htm">Home</a>
+  </li>
+  <li class="nav-item tit">
+    <a class="nav-link" href="#">About us</a>
+  </li>
+  <li class="nav-item tit">
+    <a class="nav-link" href="Combos & deals.htm">Combos & deals</a>
+  </li>
+  <li class="nav-item tit">
+    <a class="nav-link" href="#" tabindex="-1" aria-disabled="true">Health foods</a>
+  </li>
+  <a href="c:\HTML\login.htm"><button class= "btn btn-primary">LOGIN</button></a>
+  <li class="nav-count-container">
+    <i class='bx bxs-cart'></i></li>
+</ul> </div></nav>
+  <div class="log">
+
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg p-4" style="width: 350px;">
+      <h3 class="text-center mb-4">Login</h3>
+
+      <!-- Login Form -->
+      <form id="loginForm">
+        <div class="mb-3">
+          <label class="form-label">Gmail Username</label>
+          <input type="email" class="form-control" id="username" placeholder="Enter Gmail" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" placeholder="Enter password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Login</button>
+      </form>
+    </div>
+  </div></div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      // Get values
+      let user = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+
+      // Save values in localStorage
+      localStorage.setItem("username", user);
+      localStorage.setItem("password", pass);
+
+      // Redirect to dashboard page
+      window.location.href = "dashboard.html";
+    });
+  </script>
+
+</body>
+</html>

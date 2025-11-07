@@ -1,0 +1,198 @@
+.detail{
+    text-align: center;
+    padding-bottom:20px;
+    background-color:FFE8DB;
+}
+.subs{
+      margin-left:350px;
+      padding-top:20px; 
+    
+}
+.about{
+    padding:30px;
+    background-color: antiquewhite;
+    /* margin:20px; */
+    margin-top:500px;
+   
+}
+.sec{
+    padding-left:40px;
+}
+.tit{
+    padding-right:20px;
+}
+
+.fill{ 
+    padding-left:85px;
+
+}
+.head{
+    text-align:center; padding:20px;
+}
+/*.signup form{
+    padding:20px;
+}*/
+.page{
+    padding-top:20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+    /* margin-left:600px; */
+    /* width:100%; */
+    /* height:10vh; */
+}
+.pages{
+    margin-left:50%;
+    padding:7px;
+}
+
+.enter{
+    padding-top: 20px;
+}
+.s1{
+    padding-top:20px;
+    /* height: 5vh; */
+}
+/* .account1{
+  /* background-color:F08787 ;
+  width:100%;
+} */
+button{
+    width:100%;
+    height:5vh;
+}
+/* .signup form{
+    background-color: antiquewhite;} */
+    
+.logbtn{
+    padding-top:20px;
+}
+ .form{
+    background-color:FFDBB6;
+     margin-left:230px; 
+     margin-top:90px; 
+    width:45%;
+    height:90vh;
+    padding-right:80px;
+    text-align: center; 
+   
+} 
+.f1{
+    background-image:url(../Users/shanm/Downloads/autumn-leaves-composition.jpg);
+    background-size: cover;
+}
+/* lable{
+    color:white;
+} */
+.name{
+    width:300px;
+    height:4vh;
+    padding-left:70px;
+    margin-left:70px;
+}
+.combo{
+    background-color:722323;
+    text-align:center;
+    height:7vh;
+    padding-top:10px;
+    color:white;
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.f2{
+    background-color:rgb(205, 202, 202);
+}
+.offers1{
+    padding-top:40px;
+    padding-left:150px;
+
+}
+.view{
+    width:100%;
+    height:50vh;
+    /* margin-left:50px; */
+}
+/* .cont{
+    width:100%;
+    height:25vh;
+} */
+ .cont1{
+    font-size:50px;
+    color:rgb(81, 12, 12);
+ }
+ .price{
+    font-size:30px;
+    color:rgb(81, 12, 12);
+ }
+ .off1{
+    font-size:16px;
+ }
+ /* .buy1{
+    color:brown;
+ } */
+.review1{
+    text-align:center;
+    padding-top:5px;
+    
+    color:rgb(81, 12, 12);
+}
+.review2{
+         font-size:20px;
+}
+.buy1{
+    color:rgb(81, 12, 12);
+}
+.cart{
+    background-color:rgb(81, 12, 12);
+    height:20vh;
+    color:white;
+    font-size:24px;
+    text-align: center;
+    padding-top:50px;
+    font-family: Georgia, serif;
+}
+.prdctdet{
+    font-size:12px;
+    
+}
+.cartdetail{
+    padding-right:50px;
+    text-align: center;
+    padding-top:30px;
+    font-size:24px;
+    font-family:'Times New Roman', Times, serif;
+
+}
+.cartdetail2{
+    padding:55px;
+    /* border-image-width:20px; */
+    text-align: center;
+    
+}
+.product{
+   width:20px;
+   height:10vh;
+}
+.details{
+    padding-top:100px;
+    padding-right: 10px;
+}
+.im1{
+    background-image: url(../../Users/shanm/Downloads/autumn-leaves-composition.jpg);
+    background-size:cover;
+}
+.qty{
+    width:100px;
+    height:5vh;
+}
+.buy{
+    padding-top:20px;
+}
+.bdimg1{
+    background-image: url(../../Users/shanm/Downloads/autumn-leaves-composition.jpg);
+    background-size:cover;
+}
+.log{
+     background-image:url(../../Users/shanm/Downloads/autumn-leaves-composition.jpg) ;
+}
